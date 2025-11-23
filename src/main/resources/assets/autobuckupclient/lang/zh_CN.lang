@@ -1,0 +1,18 @@
+autobackup.backup_world_before_start.name=将在10秒后开始备份存档!可能会有些许卡顿
+autobackup.backup_world_start.name=存档开始备份...
+autobackup.backup_world_success.name=存档备份完成!耗时: %s ms
+autobackup.backup_dats_before_start.name=将在10秒后开始备份Dat文件!可能会有些许卡顿
+autobackup.backup_dats_start.name=Dat文件开始备份...
+autobackup.backup_dats_success.name=Dat文件备份完成!耗时: %s ms
+
+config.tab.AutoBackupClient.world=世界
+config.tab.AutoBackupClient.dats=Dat文件
+config.name.autobackup.BackupWorld=备份世界
+config.name.autobackup.BackupDelay=备份间隔
+config.comment.autobackup.BackupDelay=单位：秒
+config.name.autobackup.MaxBackupCount=最大备份数量
+config.name.autobackup.BackupDats=备份Dat文件
+config.comment.autobackup.BackupDats=包括level.dat/level.dat_mcr/level.dat_old和players中的dat文件
+config.name.autobackup.DatsBackupDelay=备份间隔
+config.comment.autobackup.DatsBackupDelay=单位：秒
+config.name.autobackup.MaxDatsBackupCount=最大备份数量

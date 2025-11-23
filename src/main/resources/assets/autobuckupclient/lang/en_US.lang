@@ -1,0 +1,18 @@
+autobackup.backup_world_before_start.name=The backup world will start after 10 seconds! There may be some lag
+autobackup.backup_world_start.name=Starts backing world up...
+autobackup.backup_world_success.name=The world backup is complete! Took: %s ms
+autobackup.backup_dats_before_start.name=The backup dat files will start after 10 seconds! There may be some lag
+autobackup.backup_dats_start.name=Starts backing dat files up...
+autobackup.backup_dats_success.name=The dat files backup is complete! Took: %s ms
+
+config.tab.AutoBackupClient.world=World
+config.tab.AutoBackupClient.dats=Dat Files
+config.name.autobackup.BackupWorld=Backup World
+config.name.autobackup.BackupDelay=Backup Delay
+config.comment.autobackup.BackupDelay=Unit: seconds
+config.name.autobackup.MaxBackupCount=Max Backup Count
+config.name.autobackup.BackupDats=Backup Dat Files
+config.comment.autobackup.BackupDats=Includes dat files in level.dat/level.dat_mcr/level.dat_old and players folder
+config.name.autobackup.DatsBackupDelay=Backup Delay
+config.comment.autobackup.DatsBackupDelay=Unit: seconds
+config.name.autobackup.MaxDatsBackupCount=Max Backup Count

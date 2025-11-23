@@ -24,12 +24,11 @@ repositories {
 }
 
 loom {
-    accessWidenerPath = file("src/main/resources/modid.accesswidener")
     mergedMinecraftJar()
     //latest fishmodloader https://github.com/MinecraftIsTooEasy/FishModLoader/releases/latest
     setFML(new File("libs\\FishModLoader-v${loader_version}.jar"))
     mods {
-        "modid" {
+        "AutoBackupClient" {
             sourceSet sourceSets.main
 //            sourceSet sourceSets.client
 //            sourceSet sourceSets.server
@@ -53,6 +52,7 @@ dependencies {
 
     // Rusted_Iron_Core API. This is technically optional, but you probably want it anyway.
     implementation files("libs\\RustedIronCore-${rusted_iron_core_version}.jar")
+    implementation files("libs\\ManyLib-2.2.3.jar")
 }
 
 processResources {

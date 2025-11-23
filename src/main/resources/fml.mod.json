@@ -1,34 +1,30 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "autobuckupclient",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "AutoBackupClient",
+	"description": "Backup world files in client side",
 	"authors": [
-		"Me!"
+		"Xy_Luce"
 	],
 	"contact": {
 		"homepage": "https://minecraftistooeasy.github.io/",
-		"sources": "https://github.com/MinecraftIsTooEasy/fish-example-mod"
+		"sources": "https://github.com/MinecraftIsTooEasy/AutoBackupClient",
+		"issues": "https://github.com/MinecraftIsTooEasy/AutoBackupClient/issues"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
-	"environment": "*",
+	"license": "MIT",
+	"icon": "assets/autobuckupclient/icon.png",
+	"environment": "client",
 	"entrypoints": {
-		"main": [
-			"com.example.ExampleMod"
+		"client": [
+			"com.moddedmite.autobackup.AutoBackupClient"
 		]
 	},
-	"mixins": [
-		"modid.mixins.json"
-	],
 	"depends": {
 		"fishmodloader": ">=3.4.0",
 		"minecraft": "1.6.4-mite",
 		"java": ">=17",
-		"rusted_iron_core": ">=1.3.5"
-	},
-	"suggests": {
-		"another-mod": "*"
+		"rusted_iron_core": ">=1.3.5",
+		"many-lib": ">=2.1.0"
 	}
 }

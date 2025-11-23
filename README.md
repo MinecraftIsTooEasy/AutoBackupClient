@@ -1,11 +1,10 @@
-# Fish Example Mod
+# AutoBackupClient
+Backup world files in client side
+Auto backup world folder, level files, and players folder
 
-## Setup
-
-For setup instructions please see the [fish documentation page](https://minecraftistooeasy.github.io/pages/docs-navigation.html) that relates to the IDE that you are using.
+## Use
+Auto backup once after entering the world, and then auto backup at the backup delay, backup folder in `.minecraft/MITE/saves/backup`
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
-
-Some content refers to Fabric Example Mod
+This mod is available under the MIT license. Feel free to learn from it and incorporate it in your own projects.
